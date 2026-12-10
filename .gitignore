@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+data/
+runs/
+model.pth
+/loss.png
+/accuracy.png
+/confusion_matrix.png
+/classification_report.csv
+/metrics.json
+/history.json
+/history.tmp

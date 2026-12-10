@@ -46,7 +46,12 @@ $(document).ready(function () {
                 $('.loader').hide();
                 $('#result').fadeIn(600);
                 $('#result').text(' Result:  ' + data);
-                console.log('Success!');
+                $('#btn-predict').show();
+            },
+            error: function (response) {
+                $('.loader').hide();
+                $('#btn-predict').show();
+                $('#result').text(response.responseText || 'Prediction failed.').show();
             },
         });
     });
