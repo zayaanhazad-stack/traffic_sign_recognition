@@ -2,6 +2,31 @@
 
 Train the original traffic-sign CNN topology on the German Traffic Sign Recognition Benchmark (GTSRB). Use the trained checkpoint to classify a cropped sign from a webcam or a Flask upload.
 
+## Results
+
+The CNN trained for 20 epochs on an Intel Arc 140V GPU. The bundled checkpoint came from epoch 19, which had the lowest validation loss (0.1257) and 95.76% validation accuracy. The scores below come from the separate official GTSRB test set of 12,630 images.
+
+| Test metric | Score |
+| --- | ---: |
+| Accuracy | **94.57%** |
+| Macro precision | 92.56% |
+| Macro recall | 92.78% |
+| Macro F1 | 92.31% |
+
+<p>
+  <img src="results/accuracy.png" width="48%" alt="Training and validation accuracy across 20 epochs">
+  <img src="results/loss.png" width="48%" alt="Training and validation loss across 20 epochs">
+</p>
+
+<details>
+<summary>View the official test-set confusion matrix</summary>
+
+![Confusion matrix with true GTSRB class IDs in rows and predicted IDs in columns](results/confusion_matrix.png)
+
+</details>
+
+[Per-class scores](results/classification_report.csv) · [Full run metrics](results/metrics.json)
+
 ## Install
 
 Use Python 3.14 and an activated virtual environment. Run these commands from the repository root. On this machine, the existing interpreter is `..\.venv\Scripts\python.exe`. Substitute that path for `python` if the Windows alias takes precedence.
