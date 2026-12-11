@@ -6,12 +6,12 @@ from pathlib import Path
 import cv2
 from PIL import Image
 
-from inference import Predictor, ROOT
+from inference import Predictor, default_checkpoint
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--checkpoint", type=Path, default=ROOT / "model.pth")
+    parser.add_argument("--checkpoint", type=Path, default=default_checkpoint())
     parser.add_argument("--camera", type=int, default=0)
     parser.add_argument("--threshold", type=float, default=0.75)
     args = parser.parse_args()

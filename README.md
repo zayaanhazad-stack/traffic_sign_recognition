@@ -59,7 +59,7 @@ python test.py
 python app.py
 ```
 
-Run the webcam and Flask commands separately. Center a single sign in the webcam box and press **Q** to exit. For Flask, visit [localhost on port 5001](http://127.0.0.1:5001) and upload a cropped sign. Both commands load the full-run `model.pth` by default. The webcam accepts `--checkpoint`, and Flask reads the `TRAFFIC_SIGN_MODEL` environment variable for another checkpoint. The model classifies a crop and expects one sign per image.
+Run the webcam and Flask commands separately. Center a single sign in the webcam box and press **Q** to exit. For Flask, visit [localhost on port 5001](http://127.0.0.1:5001) and upload a cropped sign. A fresh clone uses the included 20-epoch checkpoint at `pretrained/model.pth` and can run inference after installing the dependencies. If you train and save `model.pth` in the repository root, both commands use that checkpoint by default. The webcam accepts `--checkpoint`, and Flask reads the `TRAFFIC_SIGN_MODEL` environment variable for another checkpoint. The model classifies a crop and expects one sign per image.
 
 ## Project files
 

@@ -6,6 +6,7 @@ venv/
 data/
 runs/
 model.pth
+!/pretrained/model.pth
 /loss.png
 /accuracy.png
 /confusion_matrix.png

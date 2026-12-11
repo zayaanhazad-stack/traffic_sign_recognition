@@ -6,14 +6,14 @@ import os
 from flask import Flask, render_template, request
 from PIL import Image
 
-from inference import Predictor, ROOT
+from inference import Predictor
 
 
 def create_app(checkpoint=None):
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = 8 * 1024 * 1024
     if checkpoint is None:
-        checkpoint = os.environ.get("TRAFFIC_SIGN_MODEL", ROOT / "model.pth")
+        checkpoint = os.environ.get("TRAFFIC_SIGN_MODEL")
 
     @lru_cache(maxsize=1)
     def get_predictor():
